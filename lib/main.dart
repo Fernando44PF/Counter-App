@@ -65,7 +65,7 @@ class _MyAppState extends State<MyApp> {
               setState(() {
                 contador=0;
               });
-            },child: Text("Iniciar de 0"),
+            },child: Text("volver a 0"),
           )
             ],
           ),
